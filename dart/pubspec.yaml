@@ -1,0 +1,16 @@
+name: apiverve_tradebalance
+description: "Trade Balance provides monthly US international trade data - exports, imports, and the resulting goods-and-services trade balance (deficit or surplus) on a Balance of Payments basis. Each month comes with the previous month's balance, and paid plans add month-on-month and year-on-year changes, rolling 12-month totals and the last 12 months."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/tradebalance?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/tradebalance-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
